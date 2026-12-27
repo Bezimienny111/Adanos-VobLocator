@@ -55,3 +55,9 @@ Press **Y** to show or hide world markers. Adjust the range with **Shift + −**
 **Frame style** offers Classic, Thin and Corners. **Item frames** controls which item categories receive a border. **Frames for living NPCs** enables group colors. Choose **Camera** for updates tied to the current DirectX 12 view or **Display** for monitor-based updates. ItemMap is optional.
 
 To disable the plugin, close the game and append `.off` to the DLL name. For a source build, place the Adanos-Core repository beside this project and run `.\build.ps1` with Visual Studio 2022 x64 C++ tools and the Windows SDK installed.
+
+## Licencja / License
+
+Własny kod projektu udostępniamy na [Mozilla Public License 2.0](https://github.com/Bezimienny111/Adanos-VobLocator/blob/main/LICENSE). [Kod źródłowy](https://github.com/Bezimienny111/Adanos-VobLocator) jest dostępny na GitHubie. Wybierz tag zgodny z numerem wydania.
+
+Original project code is licensed under the [Mozilla Public License 2.0](https://github.com/Bezimienny111/Adanos-VobLocator/blob/main/LICENSE). Get the [source code](https://github.com/Bezimienny111/Adanos-VobLocator) from the tag matching your release.
