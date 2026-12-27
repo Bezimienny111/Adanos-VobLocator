@@ -1,6 +1,30 @@
-# Adanos VobLocator
+# Adanos VobLocator 0.1.4
 
-Wymagane są **Adanos Core 0.1.0** z API 1 i Adanos 1.3.1 (1e5bb572) na Windows x64. ReShade instalujesz raz z Core. Pozostałe moduły są opcjonalne.
+**[Pobierz Core i wtyczki (ZIP)](https://github.com/Bezimienny111/Adanos-Core/blob/main/DOWNLOADS.md#polski)** · **[Download Core and plugins (ZIP)](https://github.com/Bezimienny111/Adanos-Core/blob/main/DOWNLOADS.md#english)**
+
+[Polski](#polski) · [English](#english)
+
+## Polski
+
+W Core 0.1.23 licznik w rogu pokazuje też etap skanowania przy starcie. Po wczytaniu danych ponownie pokazuje zasięg i liczbę znaczników.
+
+Jeśli widzisz HP postaci bez jej znacznika, zaktualizuj Core do 0.1.23 i sprawdź w F6 zasięg, kategorie NPC oraz zasłanianie.
+
+W **F6** kliknij **Auto**, **PL** lub **EN** w nagłówku dowolnej zakładki. Core 0.1.21 od razu zmieni język wtyczek i zapisze wybór w `AdanosCore.ini`. Tryb Auto korzysta z języka tekstów gry.
+
+Do pracy bez indeksu wymagane są **Adanos Core 0.1.8** z API 1 i Adanos 1.3.1 (1e5bb572) na Windows x64. ReShade instalujesz raz z Core. Pozostałe moduły są opcjonalne.
+
+## Ramki ikon w wersji 0.1.3
+
+W **F6 → VobLocator → Ramki żywych NPC** włączysz obramowanie neutralnych i nierozpoznanych postaci, przyjaciół, drużyny, nieprzychylnych i wrogów. Zwłoki zachowują symbol czaszki. Widoczność poszczególnych grup zależy od filtrów.
+
+Z Core 0.1.18 w **Styl ramek** wybierzesz **Klasyczne**, **Cienkie** lub **Narożniki**. Cienkie ramki mają lekkie przyciemnienie tła. Narożniki pozostawiają środek przezroczysty. Oba warianty zachowują kolor grupy NPC, a dla przedmiotów używają złotego obrysu. Ramki przedmiotów włącza się osobno. Na skrzyniach w świecie gry wybrany styl zachowuje kolor rodzaju skrzyni lub zamka. Działa również po wyłączeniu ikon ekwipunku. Oznaczenia na mapie pozostają bez zmian.
+
+Opcja `FrameStyle` w sekcji `[Main]` pliku `VobLocator.ini` przyjmuje 0 (klasyczne), 1 (cienkie, domyślne) lub 2 (narożniki). Starszy Core wyświetla klasyczne ramki.
+
+## Płynność ikon
+
+Wersja 0.1.1 z Core 0.1.15 korzysta z bieżącej kamery podczas wyświetlania każdej klatki DirectX 12. W **F6 → VobLocator → Odświeżanie ikon** wybierz **Kamera** (`CameraSync=1`). Opcja **Monitor** pozwala porównać zachowanie ze starszym sposobem rysowania. Starsze wydania Core obsługują dotychczasowe rysowanie.
 
 ## Instalacja i obsługa
 
@@ -8,10 +32,26 @@ Przy zamkniętej grze rozpakuj wydanie ZIP obok `adanos.exe`. Sprawdź obecnoś�
 
 **Y** przełącza ikony w świecie. **Shift + −** i **Shift + =** zmieniają zasięg. W F6 ustawisz m.in. kategorie, ramki, zasłanianie, położenie ikon przeciwników i filtrowanie opróżnionych ciał.
 
-Po pierwszej instalacji i zmianie modów przygotuj lokalny indeks poleceniem `Prepare-Index.cmd` z Core. Widoczność za przeszkodami jest przybliżona.
+Core 0.1.8 odczytuje archiwa gry i modów przy każdym uruchomieniu. VobLocator działa bez ItemMapy, Pythona i `VobLocator.dat`. Zasłanianie przez budynki jest przybliżone. Przy braku obrazu przedmiotu zobaczysz symbol kategorii. W starszych wersjach Core pełna obsługa wymagała `Prepare-Index.cmd`.
 
 Aby wyłączyć wtyczkę, po zamknięciu gry dodaj końcówkę `.off` do nazwy DLL. W razie problemów sprawdź wpis VobLocator w `AdanosPlugins.log`.
 
 ## Budowanie
 
-Pobierz SDK z wydania Core 0.1.0 albo umieść repozytorium Adanos-Core obok tego projektu. W PowerShell uruchom `.\build.ps1` lub `.\release.ps1`. Jeżeli używasz rozpakowanego SDK, dodaj `-Sdk 'ścieżka\sdk'`. Wymagany jest MSVC 2022 x64 z Windows SDK. Paczka trafia do `dist`.
+Pobierz SDK z wydania Core 0.1.21 albo umieść repozytorium Adanos-Core obok tego projektu. W PowerShell uruchom `.\build.ps1` lub `.\release.ps1`. Jeżeli używasz rozpakowanego SDK, dodaj `-Sdk 'ścieżka\sdk'`. Wymagany jest MSVC 2022 x64 z Windows SDK. Paczka trafia do `dist`.
+
+## English
+
+In Core 0.1.23 the corner counter also shows the current scan stage at startup. Once ready, it shows the range and marker count again.
+
+If a character has a health bar but no marker, update Core to 0.1.23 and check range, NPC categories and occlusion in F6.
+
+Close the game. Install [Adanos Core 0.1.23](https://github.com/Bezimienny111/Adanos-Core) with compatible ReShade on Adanos 1.3.1 (1e5bb572), Windows x64. Keep any existing ReShade files. Place `AdanosPlugins/VobLocator.dll` in the folder containing `adanos.exe` and start the game normally. F6 saves changes to `VobLocator.ini` beside the executable.
+
+In **F6**, click **Auto**, **PL** or **EN** at the top of any tab. Core switches the plugin language immediately and saves your choice in `AdanosCore.ini`. Auto follows the game text language.
+
+Press **Y** to show or hide world markers. Adjust the range with **Shift + −** and **Shift + =**. In **F6 → VobLocator** choose which items and NPC groups to show. You can hide empty chests and looted bodies, adjust size and opacity, and choose how buildings and characters obscure icons.
+
+**Frame style** offers Classic, Thin and Corners. **Item frames** controls which item categories receive a border. **Frames for living NPCs** enables group colors. Choose **Camera** for updates tied to the current DirectX 12 view or **Display** for monitor-based updates. ItemMap is optional.
+
+To disable the plugin, close the game and append `.off` to the DLL name. For a source build, place the Adanos-Core repository beside this project and run `.\build.ps1` with Visual Studio 2022 x64 C++ tools and the Windows SDK installed.

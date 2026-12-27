@@ -1,5 +1,5 @@
 param([string]$Sdk="$PSScriptRoot\..\Adanos-Core\sdk",[string]$OutDir="$PSScriptRoot\dist",
-      [ValidatePattern('^[0-9]+\.[0-9]+\.[0-9]+$')][string]$Version='0.1.0')
+      [ValidatePattern('^[0-9]+\.[0-9]+\.[0-9]+$')][string]$Version='0.1.4')
 $ErrorActionPreference='Stop'
 & "$PSScriptRoot\build.ps1" -Sdk $Sdk
 . "$Sdk\Pack.ps1"
