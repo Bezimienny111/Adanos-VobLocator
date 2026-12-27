@@ -1,10 +1,10 @@
 # Adanos VobLocator 0.1.4
 
-**[Pobierz Core i wtyczki (ZIP)](https://github.com/Bezimienny111/Adanos-Core/blob/main/DOWNLOADS.md#polski)** · **[Download Core and plugins (ZIP)](https://github.com/Bezimienny111/Adanos-Core/blob/main/DOWNLOADS.md#english)**
-
 [Polski](#polski) · [English](#english)
 
 ## Polski
+
+[**← Wróć do centrum pobierania**](https://github.com/Bezimienny111/Adanos-Core/blob/main/DOWNLOADS.md#polski)
 
 W Core 0.1.23 licznik w rogu pokazuje też etap skanowania przy starcie. Po wczytaniu danych ponownie pokazuje zasięg i liczbę znaczników.
 
@@ -40,7 +40,11 @@ Aby wyłączyć wtyczkę, po zamknięciu gry dodaj końcówkę `.off` do nazwy D
 
 Pobierz SDK z wydania Core 0.1.21 albo umieść repozytorium Adanos-Core obok tego projektu. W PowerShell uruchom `.\build.ps1` lub `.\release.ps1`. Jeżeli używasz rozpakowanego SDK, dodaj `-Sdk 'ścieżka\sdk'`. Wymagany jest MSVC 2022 x64 z Windows SDK. Paczka trafia do `dist`.
 
+[**← Wróć do centrum pobierania**](https://github.com/Bezimienny111/Adanos-Core/blob/main/DOWNLOADS.md#polski)
+
 ## English
+
+[**← Back to the download center**](https://github.com/Bezimienny111/Adanos-Core/blob/main/DOWNLOADS.md#english)
 
 In Core 0.1.23 the corner counter also shows the current scan stage at startup. Once ready, it shows the range and marker count again.
 
@@ -55,6 +59,8 @@ Press **Y** to show or hide world markers. Adjust the range with **Shift + −**
 **Frame style** offers Classic, Thin and Corners. **Item frames** controls which item categories receive a border. **Frames for living NPCs** enables group colors. Choose **Camera** for updates tied to the current DirectX 12 view or **Display** for monitor-based updates. ItemMap is optional.
 
 To disable the plugin, close the game and append `.off` to the DLL name. For a source build, place the Adanos-Core repository beside this project and run `.\build.ps1` with Visual Studio 2022 x64 C++ tools and the Windows SDK installed.
+
+[**← Back to the download center**](https://github.com/Bezimienny111/Adanos-Core/blob/main/DOWNLOADS.md#english)
 
 ## Licencja / License
 
