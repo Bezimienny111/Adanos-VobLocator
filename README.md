@@ -6,6 +6,8 @@
 
 [**← Wróć do centrum pobierania**](https://github.com/Bezimienny111/Adanos-Core/blob/main/DOWNLOADS.md#polski)
 
+[**🐞 Zgłoś błąd na Discordzie**](https://discord.gg/hP2g4MQS5T) · Podaj nazwę wtyczki i numery wersji gry, Core oraz wtyczki. Opisz, jak odtworzyć problem.
+
 W Core 0.1.23 licznik w rogu pokazuje też etap skanowania przy starcie. Po wczytaniu danych ponownie pokazuje zasięg i liczbę znaczników.
 
 Jeśli widzisz HP postaci bez jej znacznika, zaktualizuj Core do 0.1.23 i sprawdź w F6 zasięg, kategorie NPC oraz zasłanianie.
@@ -45,6 +47,8 @@ Pobierz SDK z wydania Core 0.1.21 albo umieść repozytorium Adanos-Core obok te
 ## English
 
 [**← Back to the download center**](https://github.com/Bezimienny111/Adanos-Core/blob/main/DOWNLOADS.md#english)
+
+[**🐞 Report a bug on Discord**](https://discord.gg/hP2g4MQS5T) · Include your Adanos and Core versions, the plugin name and version, and steps to reproduce the issue.
 
 In Core 0.1.23 the corner counter also shows the current scan stage at startup. Once ready, it shows the range and marker count again.
 
