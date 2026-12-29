@@ -2,6 +2,7 @@
 #pragma once
 
 #include "Hud.h"
+#include "ItemOutline.h"
 
 namespace adanos {
 // A legacy Core does not request the setting and keeps the original artwork.
@@ -93,7 +94,12 @@ void Hud::drawLocator(Frame& frame,bool late) {
     auto* batch=late && output && options[CameraSync] ? &output->staging : nullptr;
     std::unique_ptr<Gdiplus::Bitmap> sheet;
     std::unique_ptr<Gdiplus::Graphics> paint;
-    const int limit=int(std::min<size_t>(IconBatch::capacity,world.items.size()+world.people.size()));
+    static thread_local ItemOutline outline;
+    Interactions table{};
+    const bool contours=locatorOutlines.enabled && locatorOutlines.lookup && !world.items.empty() &&
+        world.get(world.address.objects,table) && table.valid();
+    const int limit=contours ? IconBatch::capacity :
+        int(std::min<size_t>(IconBatch::capacity,world.items.size()+world.people.size()));
     if (batch && limit) {
         batch->view=world.address.view;
         batch->poses=world.address.app ? world.address.app+profile::app::poses : 0;
@@ -124,6 +130,10 @@ void Hud::drawLocator(Frame& frame,bool late) {
             if (options[Buildings] && scenery.blocked(eye,point,distance)) continue;
             bool framed=options.framed(m.category);
             const BYTE alpha=iconAlpha(options[Opacity],framed ? 0.f : distance,range);
+            if (contours && group==&world.items && outline.draw(frame,m,point,width,height,alpha,table.visuals,batch)) {
+                ++count;
+                continue;
+            }
             int size=int(iconSize)+4;
             int half=size/2;
             if (framed || (isChest(m.category) && locatorFrameStyle)) half+=locatorFrameStyle ? 3 : 5;

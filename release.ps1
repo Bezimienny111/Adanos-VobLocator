@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: MPL-2.0
 param([string]$Sdk="$PSScriptRoot\..\Adanos-Core\sdk",[string]$OutDir="$PSScriptRoot\dist",
-      [ValidatePattern('^[0-9]+\.[0-9]+\.[0-9]+$')][string]$Version='0.1.4')
+      [ValidatePattern('^[0-9]+\.[0-9]+\.[0-9]+$')][string]$Version='0.1.5')
 $ErrorActionPreference='Stop'
 & "$PSScriptRoot\build.ps1" -Sdk $Sdk
 . "$Sdk\Pack.ps1"

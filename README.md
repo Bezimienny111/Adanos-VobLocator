@@ -1,20 +1,24 @@
-# Adanos VobLocator 0.1.4
+# Adanos VobLocator 0.1.5
 
 [Polski](#polski) · [English](#english)
 
 ## Polski
 
+**Wersja 0.1.5 z Core 0.1.25** poprawia rozpoznawanie zwłok, które mogły otrzymywać znacznik żywego NPC. W F6 możesz ukryć opróżnione ciała. Licznik zasięgu i znaczników układa się razem z FPS, tytułem zadania i statusem AutoLoot. Ramki tych napisów przełączysz w **F6 → Core → Ramki napisów HUD**.
+
+Luźne przedmioty mają ikony. Eksperymentalny złoty obrys jest wyłączony. W standardowej wersji opcja jest ukryta w F6, a wpis `LooseItemStyle` w INI jest pomijany.
+
 [**← Wróć do centrum pobierania**](https://github.com/Bezimienny111/Adanos-Core/blob/main/DOWNLOADS.md#polski)
 
 [**🐞 Zgłoś błąd na Discordzie**](https://discord.gg/hP2g4MQS5T) · Podaj nazwę wtyczki i numery wersji gry, Core oraz wtyczki. Opisz, jak odtworzyć problem.
 
-W Core 0.1.23 licznik w rogu pokazuje też etap skanowania przy starcie. Po wczytaniu danych ponownie pokazuje zasięg i liczbę znaczników.
+W Core 0.1.25 licznik w rogu pokazuje też etap skanowania przy starcie. Po wczytaniu danych ponownie pokazuje zasięg i liczbę znaczników.
 
-Jeśli widzisz HP postaci bez jej znacznika, zaktualizuj Core do 0.1.23 i sprawdź w F6 zasięg, kategorie NPC oraz zasłanianie.
+Jeśli widzisz HP postaci bez jej znacznika, zaktualizuj Core do 0.1.25 i sprawdź w F6 zasięg, kategorie NPC oraz zasłanianie.
 
-W **F6** kliknij **Auto**, **PL** lub **EN** w nagłówku dowolnej zakładki. Core 0.1.21 od razu zmieni język wtyczek i zapisze wybór w `AdanosCore.ini`. Tryb Auto korzysta z języka tekstów gry.
+W **F6** kliknij **Auto**, **PL** lub **EN** w nagłówku dowolnej zakładki. Core 0.1.25 od razu zmieni język wtyczek i zapisze wybór w `AdanosCore.ini`. Tryb Auto korzysta z języka tekstów gry.
 
-Do pracy bez indeksu wymagane są **Adanos Core 0.1.8** z API 1 i Adanos 1.3.1 (1e5bb572) na Windows x64. ReShade instalujesz raz z Core. Pozostałe moduły są opcjonalne.
+Do tej wersji zalecamy **Adanos Core 0.1.25** z API 1 i Adanos 1.3.1 (1e5bb572) na Windows x64. ReShade instalujesz raz z Core. Pozostałe moduły są opcjonalne.
 
 ## Ramki ikon w wersji 0.1.3
 
@@ -34,27 +38,31 @@ Przy zamkniętej grze rozpakuj wydanie ZIP obok `adanos.exe`. Sprawdź obecnoś�
 
 **Y** przełącza ikony w świecie. **Shift + −** i **Shift + =** zmieniają zasięg. W F6 ustawisz m.in. kategorie, ramki, zasłanianie, położenie ikon przeciwników i filtrowanie opróżnionych ciał.
 
-Core 0.1.8 odczytuje archiwa gry i modów przy każdym uruchomieniu. VobLocator działa bez ItemMapy, Pythona i `VobLocator.dat`. Zasłanianie przez budynki jest przybliżone. Przy braku obrazu przedmiotu zobaczysz symbol kategorii. W starszych wersjach Core pełna obsługa wymagała `Prepare-Index.cmd`.
+Core odczytuje archiwa gry i modów przy każdym uruchomieniu. VobLocator działa bez ItemMapy, Pythona i `VobLocator.dat`. Zasłanianie przez budynki jest przybliżone. Przy braku obrazu przedmiotu zobaczysz symbol kategorii. W starszych wersjach Core pełna obsługa wymagała `Prepare-Index.cmd`.
 
 Aby wyłączyć wtyczkę, po zamknięciu gry dodaj końcówkę `.off` do nazwy DLL. W razie problemów sprawdź wpis VobLocator w `AdanosPlugins.log`.
 
 ## Budowanie
 
-Pobierz SDK z wydania Core 0.1.21 albo umieść repozytorium Adanos-Core obok tego projektu. W PowerShell uruchom `.\build.ps1` lub `.\release.ps1`. Jeżeli używasz rozpakowanego SDK, dodaj `-Sdk 'ścieżka\sdk'`. Wymagany jest MSVC 2022 x64 z Windows SDK. Paczka trafia do `dist`.
+Pobierz SDK z wydania Core 0.1.25 albo umieść repozytorium Adanos-Core obok tego projektu. W PowerShell uruchom `.\build.ps1` lub `.\release.ps1`. Jeżeli używasz rozpakowanego SDK, dodaj `-Sdk 'ścieżka\sdk'`. Wymagany jest MSVC 2022 x64 z Windows SDK. Paczka trafia do `dist`.
 
 [**← Wróć do centrum pobierania**](https://github.com/Bezimienny111/Adanos-Core/blob/main/DOWNLOADS.md#polski)
 
 ## English
 
+**Version 0.1.5 with Core 0.1.25** fixes bodies incorrectly marked as living NPCs. You can hide looted bodies in F6. Range and marker count stack with FPS, tracked quest and AutoLoot status. Toggle their frames under **F6 → Core → HUD text frames**.
+
+Loose items use icons. Experimental gold outlines are disabled. Standard builds hide the F6 option and ignore the `LooseItemStyle` INI entry.
+
 [**← Back to the download center**](https://github.com/Bezimienny111/Adanos-Core/blob/main/DOWNLOADS.md#english)
 
 [**🐞 Report a bug on Discord**](https://discord.gg/hP2g4MQS5T) · Include your Adanos and Core versions, the plugin name and version, and steps to reproduce the issue.
 
-In Core 0.1.23 the corner counter also shows the current scan stage at startup. Once ready, it shows the range and marker count again.
+In Core 0.1.25 the corner counter also shows the current scan stage at startup. Once ready, it shows the range and marker count again.
 
-If a character has a health bar but no marker, update Core to 0.1.23 and check range, NPC categories and occlusion in F6.
+If a character has a health bar but no marker, update Core to 0.1.25 and check range, NPC categories and occlusion in F6.
 
-Close the game. Install [Adanos Core 0.1.23](https://github.com/Bezimienny111/Adanos-Core) with compatible ReShade on Adanos 1.3.1 (1e5bb572), Windows x64. Keep any existing ReShade files. Place `AdanosPlugins/VobLocator.dll` in the folder containing `adanos.exe` and start the game normally. F6 saves changes to `VobLocator.ini` beside the executable.
+Close the game. Install [Adanos Core 0.1.25](https://github.com/Bezimienny111/Adanos-Core) with compatible ReShade on Adanos 1.3.1 (1e5bb572), Windows x64. Keep any existing ReShade files. Place `AdanosPlugins/VobLocator.dll` in the folder containing `adanos.exe` and start the game normally. F6 saves changes to `VobLocator.ini` beside the executable.
 
 In **F6**, click **Auto**, **PL** or **EN** at the top of any tab. Core switches the plugin language immediately and saves your choice in `AdanosCore.ini`. Auto follows the game text language.
 

@@ -2,6 +2,11 @@
 #include "VobLocator.h"
 
 namespace adanos {
+#ifdef ADANOS_EXPERIMENTAL_ITEM_OUTLINES
+extern "C" __declspec(dllexport) ItemOutlinesV1* GetAdanosItemOutlinesV1() {
+    return &locatorOutlines;
+}
+#endif
 extern "C" __declspec(dllexport) unsigned* GetAdanosFrameStyleV1() {
     return &locatorFrameStyle;
 }
